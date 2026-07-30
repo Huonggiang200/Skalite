@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wine: #681426;
+  --color-cobalt: #2145FF;
+  --color-tomato: #F0442E;
+  --color-sunflower: #FFC928;
+  --color-charcoal: #171515;
+  --color-coolwhite: #F7F8FA;
+
+  --font-serif: "DM Serif Display", serif;
+  --font-sans: "Space Grotesk", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans bg-coolwhite text-charcoal antialiased overflow-x-hidden;
+  }
+}
+
+/* Hide scrollbar for the horizontal menu */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom selection */
+::selection {
+  @apply bg-sunflower text-charcoal;
+}

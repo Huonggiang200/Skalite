@@ -1,0 +1,6 @@
+{
+  "name": "Skalite Bulgarian Restaurant",
+  "description": "A visually distinctive, fully responsive one-page restaurant website for Skalite in Norwich.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
